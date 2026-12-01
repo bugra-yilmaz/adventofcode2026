@@ -1,0 +1,3 @@
+[alias]
+aoc-puzzle = "run --quiet --package support --bin aoc-puzzle --"
+aoc-answer = "run --quiet --package support --bin aoc-answer --"

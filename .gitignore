@@ -1,0 +1,5 @@
+.idea/
+/target/
+*.token
+*input.txt
+.DS_Store
