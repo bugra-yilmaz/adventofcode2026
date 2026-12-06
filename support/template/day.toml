@@ -1,0 +1,15 @@
+[package]
+name = "__DAY__"
+edition.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "__DAY__-part1"
+path = "part1.rs"
+
+[[bin]]
+name = "__DAY__-part2"
+path = "part2.rs"

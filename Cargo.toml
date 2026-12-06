@@ -1,0 +1,21 @@
+# Every day is its own small package (a "crate"), and so is `support`. Together they
+# form one workspace: one Cargo.lock and one target/ directory for all of them.
+[workspace]
+# `cargo aoc-puzzle` adds each new day here.
+members = [
+    "support",
+]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+publish = false
+
+# Clippy's equivalent of the debug-statements hook: catch leftover dbg!() calls.
+[workspace.lints.clippy]
+dbg_macro = "warn"
+
+# Integers have a fixed size in Rust. Debug builds panic on overflow, release
+# builds silently wrap around unless told otherwise.
+[profile.release]
+overflow-checks = true
