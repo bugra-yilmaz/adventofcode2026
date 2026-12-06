@@ -4,6 +4,7 @@
 # `cargo aoc-puzzle` adds each new day here.
 members = [
     "support",
+    "day01",
 ]
 resolver = "3"
 
